@@ -1,28 +1,22 @@
 # Mateus Dogan
 
-Bacharel em Matemática Aplicada e Computacional pela UNICAMP. Trabalho com dados, planejamento financeiro (FP&A) e produtos de dados.
+Bacharel em Matemática Aplicada e Computacional pela Universidade Estadual de Campinas (UNICAMP).
 
-- **Dados:** pipelines de ETL em Python e SQL, modelos de previsão e Machine Learning.
-- **FP&A:** forecast, orçamento, fechamento mensal e relatórios automáticos.
-- **Produto:** ferramentas internas e sites construídos a partir do retorno de quem usa.
-- **Otimização:** programação linear e inteira e heurísticas, da iniciação científica.
+Meu interesse está em transformar problemas reais em modelos matemáticos e resolvê-los com computação: formular, escolher o método, implementar e medir o resultado.
 
-**Stack:** Python (Pandas, NumPy, Scikit-learn, XGBoost), SQL, PostgreSQL, DuckDB, Excel, C, Git, LaTeX.
+## Áreas
 
-## Projetos
+**Otimização.** Programação linear e inteira, métodos exatos e heurísticas para problemas em grafos. Na iniciação científica, trabalho com o Problema da Árvore Geradora Mínima Generalizada (GMST), com Gurobi, OR-Tools e implementações em C. Também otimização contínua: gradiente com busca de Armijo, BFGS e métodos espectrais.
 
-| Projeto | Área | O que é |
-|---|---|---|
-| [IGA](https://github.com/MateusDogan/IGA) | Produto | Site de um escritório de arquitetura, feito para o cliente, com formulário de contato. [Ver no ar](https://mateusdogan.github.io/IGA/) |
-| [Oscilatory-Analysis](https://github.com/MateusDogan/Oscilatory-Analysis) | Dados | Análise de sinais oscilatórios com FFT e método de Prony, em Python e C |
-| [MS629](https://github.com/MateusDogan/MS629) | Otimização | Métodos de otimização: gradiente com busca de Armijo, BFGS e espectral |
-| [CV](https://github.com/MateusDogan/CV) | | Currículos em LaTeX, um por área, gerados por script |
+**Modelagem e métodos numéricos.** Equações diferenciais, análise de sinais (transformada de Fourier, método de Prony) e álgebra linear aplicada.
 
-### Em andamento
+**Inteligência Artificial.** Redes neurais informadas pela física (PINNs), com formulação fraca para a equação de Burgers; modelos de previsão e séries temporais; Machine Learning com Scikit-learn e XGBoost.
 
-- **Previsão de demanda do restaurante universitário** (`MS571`): sendo reescrito para publicação.
-- **Drivers macroeconômicos para FP&A**: indicadores do Banco Central e do Boletim Focus aplicados ao orçamento de uma empresa fictícia.
-- **ERP para lojas de roupa**: cadastro com grade, caixa, estoque, fechamento e reposição.
+**Estatística e dados.** Inferência, testes de hipótese e análise de dados em Python e SQL.
+
+## Ferramentas
+
+Python (NumPy, Pandas, Scikit-learn, TensorFlow), C, SQL, Gurobi, OR-Tools, LaTeX, Git.
 
 ## Contato
 
