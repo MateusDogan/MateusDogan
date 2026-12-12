@@ -2,7 +2,7 @@
 
 Bacharel em Matemática Aplicada e Computacional pela Universidade Estadual de Campinas (UNICAMP). Atualmente sou analista de dados, com atuação voltada a FP&A: planejamento financeiro, orçamento e análise de resultados.
 
-Minha formação combina matemática, estatística e computação, com um objetivo comum: construir modelos que expliquem os dados e ajudem a tomar decisões. Onde mais me aprofundei foi em otimização, principalmente inteira, que estudo na iniciação científica, e em inteligência artificial, que pratiquei em projetos de previsão e redes neurais.
+Minha formação combina matemática, estatística e computação, com um objetivo comum: construir modelos que expliquem os dados e ajudem a tomar decisões. Onde mais me aprofundei foi em otimização, principalmente inteira, que pesquisei na iniciação científica, e em inteligência artificial, que pratiquei em projetos de previsão e redes neurais.
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
@@ -19,7 +19,7 @@ Minha formação combina matemática, estatística e computação, com um objeti
 
 ## Áreas
 
-**Otimização.** Programação linear e inteira, com branch-and-bound, planos de corte e GRASP. Na iniciação científica, estudo o Problema da Árvore Geradora Mínima Generalizada (GMST) com Gurobi e OR-Tools. Também otimização contínua, como BFGS e métodos espectrais.
+**Otimização.** Programação linear e inteira, com branch-and-bound, planos de corte e GRASP. Na iniciação científica, pesquisei o Problema da Árvore Geradora Mínima Generalizada (GMST) com Gurobi e OR-Tools. Também otimização contínua, como BFGS e métodos espectrais.
 
 **Machine Learning e IA.** Modelos supervisionados e não supervisionados, previsão e séries temporais, e redes neurais com PyTorch, incluindo redes neurais informadas pela física (PINNs).
 
